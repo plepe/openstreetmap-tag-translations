@@ -6006,23 +6006,23 @@
         "description": "Key \"xmas:feature\". See https://wiki.openstreetmap.org/wiki/Key:xmas:feature"
     },
     "tag:xmas:feature=event": {
-        "message": "",
+        "message": "クリスマスイベント",
         "description": "Tag \"xmas:feature=event\". See https://wiki.openstreetmap.org/wiki/Tag:xmas:feature=event"
     },
     "tag:xmas:feature=market": {
-        "message": "",
+        "message": "クリスマスマーケット",
         "description": "Tag \"xmas:feature=market\". See https://wiki.openstreetmap.org/wiki/Tag:xmas:feature=market"
     },
     "tag:xmas:feature=pyramid": {
-        "message": "",
+        "message": "クリスマスピラミッド",
         "description": "Tag \"xmas:feature=pyramid\". See https://wiki.openstreetmap.org/wiki/Tag:xmas:feature=pyramid"
     },
     "tag:xmas:feature=shop": {
-        "message": "",
+        "message": "クリスマスショップ",
         "description": "Tag \"xmas:feature=shop\". See https://wiki.openstreetmap.org/wiki/Tag:xmas:feature=shop"
     },
     "tag:xmas:feature=tree": {
-        "message": "",
+        "message": "クリスマスツリー",
         "description": "Tag \"xmas:feature=tree\". See https://wiki.openstreetmap.org/wiki/Tag:xmas:feature=tree"
     },
     "tag:aeroway=aerodrome": {
@@ -6048,5 +6048,26 @@
     "tag:contact:phone": {
         "message": "電話番号",
         "description": "Key \"phone\". See https://wiki.openstreetmap.org/wiki/Key:phone"
+    },
+    "tag:year_of_construction": {
+        "message": "建築年"
+    },
+    "tag:xmas:feature=lighting": {
+        "message": "クリスマス照明"
+    },
+    "tag:access=customers": {
+        "message": "お客様のみ"
+    },
+    "tag:access=delivery": {
+        "message": "配送のみ"
+    },
+    "tag:access=designated": {
+        "message": "特定の利用が示された道路"
+    },
+    "tag:access=destination": {
+        "message": "目的地用"
+    },
+    "tag:access=discouraged": {
+        "message": "非推奨"
     }
 }
