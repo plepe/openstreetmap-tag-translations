@@ -3666,7 +3666,7 @@
         "description": "Tag \"natural=arete\". See https://wiki.openstreetmap.org/wiki/Tag:natural=arete"
     },
     "tag:natural=bare_rock": {
-        "message": "",
+        "message": "Roca desnuda",
         "description": "Tag \"natural=bare_rock\". See https://wiki.openstreetmap.org/wiki/Tag:natural=bare_rock"
     },
     "tag:natural=bay": {
@@ -3766,7 +3766,7 @@
         "description": "Tag \"natural=river_terrace\". See https://wiki.openstreetmap.org/wiki/Tag:natural=river_terrace"
     },
     "tag:natural=rock": {
-        "message": "",
+        "message": "Roca",
         "description": "Tag \"natural=rock\". See https://wiki.openstreetmap.org/wiki/Tag:natural=rock"
     },
     "tag:natural=saddle": {
@@ -6122,7 +6122,7 @@
         "message": "hielo"
     },
     "tag:surface=rock": {
-        "message": "piedra"
+        "message": "roca"
     },
     "tag:surface=rubber": {
         "message": "goma"
